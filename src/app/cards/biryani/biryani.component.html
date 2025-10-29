@@ -1,0 +1,17 @@
+<body>
+
+
+    <div class="row row-cols-1 row-cols-md-6 g-4">
+        <div class="col" *ngFor="let b of zomato">
+            <div (click)="getdata(b.name)">
+                <div class="card">
+
+                    <img [src]="b.image" alt="{{b.name}}">
+                    <h6>{{b.rating}}★</h6>
+                    <p>{{b.name}}</p>
+                    <b><i>₹{{b.price}}</i></b>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>

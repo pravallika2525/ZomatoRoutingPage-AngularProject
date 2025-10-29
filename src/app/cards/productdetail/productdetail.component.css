@@ -1,0 +1,23 @@
+                                                                                    img {
+                                                                                        width: 500px;
+                                                                                        height: 500px;
+                                                                                        border: solid 2px black;
+                                                                                        border-radius: 50%;
+                                                                                    }
+                                                                                    
+                                                                                    body {
+                                                                                        padding-left: 700px;
+                                                                                        padding-top: 200px;
+                                                                                        background-color: rgb(255, 208, 78);
+                                                                                        padding-bottom: 200px;
+                                                                                    }
+                                                                                    
+                                                                                    h1 {
+                                                                                        padding-left: 90px;
+                                                                                        color: red;
+                                                                                    }
+                                                                                    
+                                                                                    h3 {
+                                                                                        padding-left: 220px;
+                                                                                        color: green;
+                                                                                    }
